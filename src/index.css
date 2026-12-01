@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Noto Sans Georgian', 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    background-color: #020617;
+    color: #f1f5f9;
+  }
+}
+
+/* Subtle cosmic background grid and portal ambient glow */
+.space-backdrop {
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(16, 185, 129, 0.12), transparent 36%),
+    radial-gradient(circle at 85% 15%, rgba(6, 182, 212, 0.1), transparent 34%),
+    radial-gradient(circle at 50% 90%, rgba(99, 102, 241, 0.08), transparent 40%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Custom sleek scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
